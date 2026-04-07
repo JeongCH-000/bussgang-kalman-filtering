@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+
+# Generated datasets and checkpoints (results/figures may still be tracked)
+data/generated/
+artifacts/checkpoints/
+
+# PyTorch checkpoints anywhere under artifacts (CSV/figures can still be tracked if desired)
+artifacts/**/*.pt
